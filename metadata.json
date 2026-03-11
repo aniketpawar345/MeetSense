@@ -1,0 +1,5 @@
+{
+  "name": "MeetSense AI",
+  "description": "AI-powered meeting assistant for recording, transcription, and collaboration.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
